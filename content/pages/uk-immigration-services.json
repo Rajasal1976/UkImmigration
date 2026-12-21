@@ -56,11 +56,11 @@
     },
     {
       "q": "Which UK immigration services do you offer?",
-      "a": "Spouse and partner visas, Skilled Worker visas, Indefinite Leave to Remain, British citizenship, Student and Graduate visas, visit visas, refusal reviews and sponsor licences for employers."
+      "a": "Spouse and partner visas, Skilled Worker visas, Indefinite Leave to Remain, British citizenship, Student and Graduate visas, visit visas and sponsor licences for employers."
     }
   ],
   "title": "UK Immigration Services | IAA-Regulated Advisers",
-  "description": "UK immigration services from IAA-regulated advisers: spouse visas, Skilled Worker, ILR, British citizenship, student, visit visas and refusal help.",
+  "description": "UK immigration services from IAA-regulated advisers: spouse visas, Skilled Worker, ILR, British citizenship, student visas, visit visas and sponsor licences.",
   "focusKeyword": "UK immigration services",
   "shareImage": "/images/share.jpg",
   "applyButton": "/contact-us/"

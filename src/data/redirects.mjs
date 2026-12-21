@@ -3,4 +3,5 @@ export const redirects = [
   ['/home/', '/'],
   ['/contact/', '/contact-us/'],
   ['/faqs/', '/faq/'],
+  ['/visa-refusal-help/', '/uk-immigration-services/'],
 ];
