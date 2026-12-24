@@ -3,7 +3,20 @@
 // It takes itself down automatically at the start of the reopening day (UK time).
 const endsAt = '2027-01-04T00:00:00Z';
 const show = Date.now() < Date.parse(endsAt);
+// WhatsApp links are hidden while the office is closed: 2pm on 24 December to 9am on 4 January.
+const waFrom = '2026-12-24T14:00:00Z';
+const waTo = '2027-01-04T09:00:00Z';
 ---
+<script is:inline define:vars={{ waFrom, waTo }}>
+  (function () {
+    function check() {
+      var now = Date.now();
+      document.documentElement.classList.toggle('wa-closed', now >= Date.parse(waFrom) && now < Date.parse(waTo));
+    }
+    check();
+    setInterval(check, 60000);
+  })();
+</script>
 {show && (
   <aside id="holiday-notice" class="holiday-notice" aria-label="Christmas opening hours">
     <div class="wrap">
@@ -17,6 +30,7 @@ const show = Date.now() < Date.parse(endsAt);
 )}
 
 <style>
+  :global(html.wa-closed a[href*="//wa.me/"]) { display: none !important; }
   .holiday-notice { background: var(--gold); color: var(--green-900); font-size: 16px; line-height: 1.45; text-align: center; }
   .holiday-notice .wrap { padding-top: 11px; padding-bottom: 11px; }
   .holiday-notice strong { font-weight: 700; color: inherit; }
