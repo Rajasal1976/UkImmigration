@@ -1,0 +1,24 @@
+---
+// Christmas closure notice across the top of every page.
+// It takes itself down automatically at the start of the reopening day (UK time).
+const endsAt = '2027-01-04T00:00:00Z';
+const show = Date.now() < Date.parse(endsAt);
+---
+{show && (
+  <aside id="holiday-notice" class="holiday-notice" aria-label="Christmas opening hours">
+    <div class="wrap">
+      <strong>Merry Christmas and a Happy New Year!</strong>{' '}
+      <span>Our office closes at 2pm on Thursday 24 December and reopens on Monday 4 January.</span>
+    </div>
+  </aside>
+  <script is:inline define:vars={{ endsAt }}>
+    if (Date.now() >= Date.parse(endsAt)) document.getElementById('holiday-notice').remove();
+  </script>
+)}
+
+<style>
+  .holiday-notice { background: var(--gold); color: var(--green-900); font-size: 16px; line-height: 1.45; text-align: center; }
+  .holiday-notice .wrap { padding-top: 11px; padding-bottom: 11px; }
+  .holiday-notice strong { font-weight: 700; color: inherit; }
+  @media (max-width: 640px) { .holiday-notice { font-size: 15px; } .holiday-notice strong { display: block; } }
+</style>

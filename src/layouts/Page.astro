@@ -3,6 +3,7 @@
 // structured data), header and footer. SEO fields are edited per page in the admin.
 import '../styles/site.css';
 import Header from '../components/Header.astro';
+import HolidayNotice from '../components/HolidayNotice.astro';
 import Footer from '../components/Footer.astro';
 import WhatsAppButton from '../components/WhatsAppButton.astro';
 import { site } from '../data/site.js';
@@ -89,6 +90,7 @@ const breadcrumb = crumbs.length > 1 ? {
   <slot name="head" />
 </head>
 <body>
+  <HolidayNotice />
   <Header />
   <slot />
   <Footer />
