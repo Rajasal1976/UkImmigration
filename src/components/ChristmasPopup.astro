@@ -1,0 +1,50 @@
+---
+// Christmas pop-up: opens once per visit, on the first page a visitor lands on.
+// Stops automatically at the start of 4 January 2027 (UK time). Left off application and client pages.
+const endsAt = '2027-01-04T00:00:00Z';
+const closesAt = '2026-12-24T14:00:00Z';
+const skip = /^\/(apply|client-forms|send|thank-you|done-for-you|admin|office)(\/|$)/.test(Astro.url.pathname);
+const show = !skip && Date.now() < Date.parse(endsAt);
+---
+{show && (
+  <dialog id="xmas-popup" class="xmas" aria-labelledby="xmas-title" aria-describedby="xmas-text">
+    <img data-src="/images/christmas-santa.svg" alt="Santa waving beside a decorated Christmas tree in the snow" width="480" height="270" />
+    <div class="xmas-body">
+      <h2 id="xmas-title">Merry Christmas and a Happy New Year!</h2>
+      <p id="xmas-text"><strong data-xmas-status>We’re closed for Christmas</strong><span>Our office reopens on <b>Monday 4 January</b>.</span></p>
+      <form method="dialog"><button class="xmas-btn" autofocus>Continue to website</button></form>
+    </div>
+    <form method="dialog"><button class="xmas-x" aria-label="Close">×</button></form>
+  </dialog>
+  <script is:inline define:vars={{ endsAt, closesAt }}>
+    (function () {
+      var d = document.getElementById('xmas-popup'), now = Date.now(), seen = false;
+      if (!d || !d.showModal || now >= Date.parse(endsAt)) return;
+      try { seen = sessionStorage.getItem('xmas-popup-2026') === '1'; } catch (e) {}
+      if (seen) return;
+      if (now < Date.parse(closesAt)) d.querySelector('[data-xmas-status]').textContent = 'We close at 2pm today, Christmas Eve';
+      var img = d.querySelector('img');
+      img.src = img.dataset.src;
+      d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+      d.showModal();
+      try { sessionStorage.setItem('xmas-popup-2026', '1'); } catch (e) {}
+    })();
+  </script>
+)}
+
+<style>
+  .xmas { width: min(480px, calc(100vw - 32px)); max-height: calc(100dvh - 24px); margin: auto; padding: 0; border: 0; border-radius: 18px; overflow: hidden auto; background: #fff; color: var(--ink); text-align: center; box-shadow: 0 24px 70px rgba(0, 0, 0, .45); }
+  .xmas::backdrop { background: rgba(6, 16, 30, .65); }
+  .xmas img { display: block; width: 100%; height: auto; background: #10264d; }
+  .xmas-body { padding: 22px 24px 26px; }
+  .xmas h2 { margin: 0; font-size: 26px; line-height: 1.2; color: #B3202A; text-wrap: balance; }
+  .xmas p { margin: 12px 0 18px; font-size: 17px; line-height: 1.5; }
+  .xmas p strong, .xmas p span { display: block; }
+  .xmas p b { white-space: nowrap; }
+  .xmas form { margin: 0; }
+  .xmas-btn { min-height: 48px; padding: 0 28px; border: 0; border-radius: 999px; background: var(--green-800); color: #fff; font: 600 16px/1 var(--sans); cursor: pointer; }
+  .xmas-x { position: absolute; top: 10px; right: 10px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(6, 16, 30, .6); color: #fff; font: 400 28px/1 var(--sans); cursor: pointer; }
+  .xmas-btn:focus-visible, .xmas-x:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+  @media (max-width: 640px) { .xmas h2 { font-size: 23px; } .xmas-body { padding: 18px 18px 22px; } }
+  @media print { .xmas { display: none; } }
+</style>

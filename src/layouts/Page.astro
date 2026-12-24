@@ -4,6 +4,7 @@
 import '../styles/site.css';
 import Header from '../components/Header.astro';
 import HolidayNotice from '../components/HolidayNotice.astro';
+import ChristmasPopup from '../components/ChristmasPopup.astro';
 import Footer from '../components/Footer.astro';
 import WhatsAppButton from '../components/WhatsAppButton.astro';
 import { site } from '../data/site.js';
@@ -91,6 +92,7 @@ const breadcrumb = crumbs.length > 1 ? {
 </head>
 <body>
   <HolidayNotice />
+  <ChristmasPopup />
   <Header />
   <slot />
   <Footer />
