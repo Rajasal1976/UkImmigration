@@ -7,12 +7,12 @@
   "navLabel": "Unmarried partner visa",
   "h1": "Unmarried partner visa",
   "h1Accent": "for couples who live together.",
-  "intro": "The unmarried partner visa is for couples who aren’t married but have lived together in a relationship like marriage for at least 2 years. Proving those 2 years is the key, and we help you build that evidence.",
-  "cardText": "For couples who have lived together for at least 2 years.",
+  "intro": "The unmarried partner visa is for couples who aren’t married but have been in a relationship like marriage for at least 2 years, usually living together. Proving those 2 years is the key, and we help you build that evidence.",
+  "cardText": "For couples in a relationship for at least 2 years, usually living together.",
   "facts": [
     {
       "value": "2 years",
-      "label": "Living together before you apply"
+      "label": "In a relationship before you apply"
     },
     {
       "value": "£29,000",
@@ -29,8 +29,8 @@
   ],
   "checklist": [
     {
-      "item": "Living together for 2 years",
-      "hint": "In a relationship akin to marriage"
+      "item": "A relationship of at least 2 years",
+      "hint": "Akin to marriage, usually living together"
     },
     {
       "item": "Your partner is British or settled"
@@ -74,8 +74,8 @@
       "needed": "Required"
     },
     {
-      "document": "Cohabitation evidence",
-      "details": "Documents addressed to you both at the same address, spread across the full 2 years.",
+      "document": "Relationship evidence",
+      "details": "Documents addressed to you both at the same address, spread across the full 2 years. If you couldn’t live together, evidence of ongoing commitment instead.",
       "needed": "Required"
     },
     {
@@ -97,7 +97,7 @@
   "rules": [
     {
       "title": "The 2-year rule",
-      "text": "You must have lived together for at least 2 years before you apply. Evidence should cover the whole period."
+      "text": "You must have been in a relationship like marriage for at least 2 years before you apply. Most couples show this by living together. If you couldn’t, you need to explain why and show ongoing commitment."
     },
     {
       "title": "The financial requirement",
@@ -118,18 +118,22 @@
   "boxLink": "/contact-us/",
   "sections": [
     {
-      "heading": "Unmarried partner visa requirements",
-      "text": "You must both be 18 or over, have lived together in a relationship akin to marriage or civil partnership for at least 2 years, and intend to live together permanently in the UK. The financial, English language and accommodation requirements are the same as for a spouse visa."
+      "heading": "Who can apply as an unmarried partner?",
+      "text": "If you aren’t married or in a civil partnership, you can still apply as a couple if you have lived together in a relationship similar to marriage for at least 2 years before you apply. If you can’t live together, for example because of work, study or cultural reasons, you may still qualify if you have been in a relationship for at least 2 years and can show ongoing commitment, such as regular contact, financial support or time spent together. Your UK partner must be British, Irish, settled in the UK, or have protected status."
     },
     {
-      "heading": "Building your 2 years of evidence",
-      "text": "The Home Office usually wants to see documents addressed to you both, or each of you, at the same address, spread across the 2 years: tenancy agreements, council tax, utility bills and bank statements. We review what you have and tell you where the gaps are."
+      "heading": "Proving you have lived together for 2 years",
+      "text": "This is the hardest part for most couples. If you live together, the Home Office expects documents addressed to you both, or to each of you, at the same address, spread across the full 2 years. Useful evidence includes:\n- A joint tenancy agreement or mortgage\n- Utility, council tax or broadband bills\n- Bank statements and official letters\n- Photos and travel records over time\n\nShort gaps can usually be explained, but gaps in the evidence are a common reason for refusal."
+    },
+    {
+      "heading": "Other requirements",
+      "text": "Unmarried partners must meet the same financial, English language and accommodation requirements as spouses: usually £29,000 a year for a new application, English at A1 level, and suitable accommodation without public funds. The route leads to settlement in the same way as a spouse visa."
     }
   ],
   "faqs": [
     {
-      "q": "How long do we need to have lived together for an unmarried partner visa?",
-      "a": "At least 2 years before you apply."
+      "q": "How long do we need to have been together for an unmarried partner visa?",
+      "a": "At least 2 years before you apply. Most couples show they lived together for that time, but you may still qualify if work, study or cultural reasons kept you apart."
     },
     {
       "q": "Do we need to have lived together in the UK?",
@@ -138,6 +142,18 @@
     {
       "q": "What if we got married recently?",
       "a": "You may apply as a spouse instead. We check which route is stronger."
+    },
+    {
+      "q": "What counts as proof we lived together?",
+      "a": "Official letters addressed to you both at the same address, spread over the period, are strongest. We review what you have and tell you where the gaps are."
+    },
+    {
+      "q": "We have lived together for less than 2 years. What can we do?",
+      "a": "If you have been together for 2 years but couldn’t live together, for example because of work or study, you may still qualify. Otherwise, you may be able to marry and apply as spouses, or apply for a fiancé(e) visa if you plan to marry in the UK. We can explain the options."
+    },
+    {
+      "q": "How long does an unmarried partner visa take?",
+      "a": "Applications from outside the UK are usually decided within about 12 weeks, and from inside the UK within about 8 weeks."
     },
     {
       "q": "Are you regulated?",
@@ -149,7 +165,7 @@
     "spouse-visa-financial-requirement"
   ],
   "title": "Unmarried Partner Visa UK | 2-Year Rule Explained",
-  "description": "Unmarried partner visa advice: the 2-year living together rule, the evidence you need, finances and English. IAA-regulated advisers.",
+  "description": "Unmarried partner visa advice: the 2-year relationship rule, living together or apart, the evidence you need, finances and English. IAA-regulated advisers.",
   "focusKeyword": "unmarried partner visa",
   "shareImage": "/images/share.jpg",
   "applyButton": "/contact-us/"
