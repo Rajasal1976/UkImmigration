@@ -12,7 +12,7 @@ Built with Astro, hosted on Netlify, edited at **/admin** (Decap CMS). Same engi
    callback URL `https://api.netlify.com/auth/done`). If you set this up for uvsuk, you can reuse the same OAuth app.
 4. **Forms:** Netlify › Forms › enable form detection, then redeploy. Add an email notification for new submissions.
    Turn on reCAPTCHA for the contact form if you get spam.
-5. **Test** on the temporary netlify.app address: open pages, try the forms, log in to `/admin`.
+5. **Test** on the website address (the temporary netlify.app address now forwards to it): open pages, try the forms, log in to `/admin`.
 6. **Domain:** Domain management › add `ukimmigrationadvisor.co.uk`, then update DNS at your registrar as Netlify shows.
    Add any old website addresses to `src/data/redirects.mjs` so they redirect to the new pages.
 7. **Google:** add the site to Google Search Console and submit `https://ukimmigrationadvisor.co.uk/sitemap-index.xml`.

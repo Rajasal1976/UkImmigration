@@ -1,3 +1,4 @@
+https://ukimmigrationadvisor.netlify.app/*  https://ukimmigrationadvisor.co.uk/:splat  301!
 /home/  /  301
 /home  /  301
 /contact/  /contact-us/  301
@@ -6,3 +7,4 @@
 /faqs  /faq/  301
 /visa-refusal-help/  /uk-immigration-services/  301
 /visa-refusal-help  /uk-immigration-services/  301
+/sitemap.xml  /sitemap-index.xml  301

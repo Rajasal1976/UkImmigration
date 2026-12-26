@@ -14,5 +14,10 @@ const binned = readdirSync('content/pages').filter((f) => f.endsWith('.json')).f
 });
 const redirects = [...fixed, ...binned];
 const lines = redirects.flatMap(([from, to]) => [`${from}  ${to}  301`, `${from.replace(/\/$/, '')}  ${to}  301`]);
+// The temporary Netlify address goes to the real website, so Google only ever sees one copy.
+// It must stay first: Netlify uses the first line that matches.
+lines.unshift('https://ukimmigrationadvisor.netlify.app/*  https://ukimmigrationadvisor.co.uk/:splat  301!');
+// Many search engines look for /sitemap.xml by default. Ours is called sitemap-index.xml.
+lines.push('/sitemap.xml  /sitemap-index.xml  301');
 writeFileSync('public/_redirects', lines.join('\n') + '\n');
 console.log(`Wrote ${redirects.length} redirects.`);
