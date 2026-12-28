@@ -14,9 +14,14 @@ import { inline } from '../lib/inline.js';
 // The words in "gold italic words" are picked out within the main heading
 const esc = (t = '') => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const accent = (h, a) => (a && h.includes(a) ? esc(h).replace(esc(a), `<em>${esc(a)}</em>`) : esc(h));
-const services = (home.services || []).map((s) => ({ ...s, page: pageBySlug[s.page] })).filter((s) => s.page);
+const toCards = (list) => (list || []).map((s) => ({ ...s, page: pageBySlug[s.page] })).filter((s) => s.page);
+const services = toCards(home.services);
+const partners = toCards(home.partners);
 import { tools } from '../data/tools.js';
 import NewsStrip from '../components/NewsStrip.astro';
+// The tools couples need most come first on the homepage
+const first = ['/spouse-visa-calculator/', '/uk-visa-fee-calculator/'];
+const homeTools = [...first.map((h) => tools.find((t) => t.href === h)).filter(Boolean), ...tools.filter((t) => !first.includes(t.href))];
 ---
 <Page title={home.title} description={home.description} crumbs={[]}>
   <main>
@@ -25,13 +30,13 @@ import NewsStrip from '../components/NewsStrip.astro';
         <span class="kicker">{home.heroEyebrow}</span>
         <h1 set:html={accent(home.heroHeading, home.heroAccent)} />
         <p class="lead">{home.heroIntro}</p>
-        <div class="btn-row"><a class="btn btn-gold" href={site.bookingUrl}>Book a consultation</a><a class="btn btn-ghost-light" href="/absence-calculator/">Check your absences</a></div>
+        <div class="btn-row"><a class="btn btn-gold" href={site.bookingUrl}>Book a consultation</a><a class="btn btn-ghost-light" href="#partner-visas">Find your visa</a></div>
       </div>
       <aside class="card-float">
         <h2>{home.cardTitle}</h2>
         <p>{home.cardText}</p>
         <ul class="rule-list">{(home.cardRules || []).map((r) => <li><span>{r.label}</span><b>{r.value}</b></li>)}</ul>
-        <a class="btn btn-gold" href="#absence" style="width:100%">Use the absence calculator</a>
+        <a class="btn btn-gold" href="/spouse-visa-calculator/" style="width:100%">Use the spouse visa calculator</a>
       </aside>
     </div></section>
 
@@ -39,9 +44,18 @@ import NewsStrip from '../components/NewsStrip.astro';
       {(home.trust || []).map((t) => <div><strong>{t.title}</strong>{t.text}</div>)}
     </div></section>
 
+    {partners.length > 0 && (
+      <section class="section" id="partner-visas"><div class="wrap">
+        <div class="section-head"><span class="kicker">Spouse and partner visas</span><h2>{home.partnersTitle}</h2><p>{home.partnersIntro} <a href="/spouse-visa-uk/">Compare all partner visas</a>.</p></div>
+        <div class="services services-3">
+          {partners.map((s) => <a class="service" href={`/${s.page.slug}/`}><span style="margin:0;color:var(--gold-text)" set:html={svg(s.icon, 26)} /><h3>{s.title || navName(s.page)}</h3><p>{s.text || s.page.cardText}</p><span>{navName(s.page)}</span></a>)}
+        </div>
+      </div></section>
+    )}
+
     <section class="section tinted" id="services"><div class="wrap">
-      <div class="section-head"><span class="kicker">How we can help</span><h2>{home.servicesTitle}</h2><p>{home.servicesIntro}</p></div>
-      <div class="services">
+      <div class="section-head"><span class="kicker">Also from our team</span><h2>{home.servicesTitle}</h2><p>{home.servicesIntro}</p></div>
+      <div class="services services-3">
         {services.map((s) => <a class="service" href={`/${s.page.slug}/`}><span style="margin:0;color:var(--gold-text)" set:html={svg(s.icon, 26)} /><h3>{s.title || navName(s.page)}</h3><p>{s.text || s.page.cardText}</p><span>Find out more</span></a>)}
       </div>
     </div></section>
@@ -49,7 +63,7 @@ import NewsStrip from '../components/NewsStrip.astro';
     <section class="section" id="tools"><div class="wrap">
       <div class="section-head"><span class="kicker">Free tools</span><h2>UK immigration tools</h2><p>Practise for the Life in the UK and English tests, and check your figures before you apply. Free, with no sign-up. <a href="/uk-immigration-tools/">See all tools</a>.</p></div>
       <div class="services">
-        {tools.map((t) => <a class={t.featured ? 'service service-featured' : 'service'} href={t.href}><span style="margin:0;color:var(--gold-text)" set:html={svg(t.icon, 26)} /><h3>{t.name}</h3><p>{t.text}</p><span>{t.featured ? 'Start a practice test' : 'Use the tool'}</span></a>)}
+        {homeTools.map((t) => <a class={t.featured ? 'service service-featured' : 'service'} href={t.href}><span style="margin:0;color:var(--gold-text)" set:html={svg(t.icon, 26)} /><h3>{t.name}</h3><p>{t.text}</p><span>{t.featured ? 'Start a practice test' : 'Use the tool'}</span></a>)}
       </div>
     </div></section>
 

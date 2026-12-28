@@ -1,5 +1,5 @@
 {
-  "heroAccent": "UK immigration",
+  "heroAccent": "be together",
   "steps": [
     {
       "title": "Consultation",
@@ -20,39 +20,43 @@
   ],
   "cardRules": [
     {
-      "label": "Indefinite Leave to Remain",
-      "value": "180 days in any 12 months"
+      "label": "Income for most new applications",
+      "value": "£29,000 a year"
     },
     {
-      "label": "British citizenship",
-      "value": "450 days in 5 years"
+      "label": "Or savings alone",
+      "value": "£88,500"
     },
     {
-      "label": "Citizenship, married to a British citizen",
-      "value": "270 days in 3 years"
+      "label": "English for a first application",
+      "value": "A1 level"
     }
   ],
-  "heroHeading": "Clear, honest advice for your UK immigration journey.",
-  "cardTitle": "Applying for settlement or citizenship?",
+  "heroHeading": "Spouse, fiancé and partner visas to be together in the UK.",
+  "cardTitle": "Do you meet the income rule?",
   "calculatorIntro": "Add your trips abroad and see how your time outside the UK measures up against the limits for settlement and citizenship.",
-  "servicesIntro": "Advice and full application support for individuals, families and employers.",
+  "servicesIntro": "We also help workers, students, families and employers.",
   "sections": [
     {
-      "heading": "UK immigration advice you can rely on",
-      "text": "Good UK immigration advice starts with an honest assessment. Before you spend money on a Home Office application, we look at your circumstances, explain which routes are open to you and what each needs, and tell you plainly if something stands in the way.\n\nWe’re a trading name of Unique Visa Services Ltd, regulated by the Immigration Advice Authority. You can check our registration on the IAA’s online register."
+      "heading": "Partner visa advice you can rely on",
+      "text": "The rules for couples are strict, and a missing payslip or bank statement can lead to a refusal. Before you spend money on an application, we look at your relationship, income and immigration history, explain which [spouse or partner visa](/spouse-visa-uk/) fits, and tell you plainly if something stands in the way.\n\nNot sure about the money side? Read our guide to the [spouse visa financial requirement](/spouse-visa-financial-requirement/)."
     },
     {
-      "heading": "Changes to settlement in 2027",
-      "text": "The government plans to move most routes to Indefinite Leave to Remain from 5 to 10 years during 2027. If you qualify now or soon, it’s worth getting UK immigration advice early. [Read about the ILR changes](/ilr-changes-2026/)."
+      "heading": "Fiancé visa or spouse visa?",
+      "text": "If you can marry outside the UK first, a spouse visa is often simpler, as you make one application before you travel. A [fiancé visa](/fiance-visa-uk/) suits couples who want their wedding in the UK. You can’t work on it, and you switch to a spouse visa after you marry. We’ll help you compare the cost and timing of both."
+    },
+    {
+      "heading": "New income check from 4 January 2027",
+      "text": "The £29,000 figure isn’t changing, but the Home Office will look more closely at whether the job or income behind an application is genuine. [Read about the new spouse visa income check](/blog/spouse-visa-income-check-4-january-2027/)."
     }
   ],
   "parentTitle": "Part of the Unique Visa Services group",
-  "heroEyebrow": "Regulated UK immigration advisers",
-  "focusKeyword": "UK immigration",
+  "heroEyebrow": "IAA-regulated partner visa advisers",
+  "focusKeyword": "partner visa",
   "stepsTitle": "A clear process, from first call to decision",
-  "heroIntro": "Expert UK immigration advice for spouse visas, Skilled Worker visas, ILR, British citizenship and sponsor licences. We assess your case properly, tell you your options plainly, and check every document before it reaches the Home Office.",
+  "heroIntro": "Married, engaged or living together? We help couples choose the right UK partner visa, meet the £29,000 financial requirement and prepare the evidence the Home Office expects. We check every document before you apply.",
   "parentText": "UK Immigration Advisory is a trading name of Unique Visa Services Ltd, regulated by the Immigration Advice Authority (IAA) and helping clients from our Manchester office since 2008. [Visit uvsuk.co.uk](https://www.uvsuk.co.uk)",
-  "title": "UK Immigration Advisory | IAA-Regulated Immigration Advice",
+  "title": "Spouse, Fiancé & Partner Visa UK Advice | IAA-Regulated",
   "trust": [
     {
       "title": "IAA regulated",
@@ -71,10 +75,22 @@
       "text": "61 Mosley Street, city centre"
     }
   ],
-  "servicesTitle": "UK immigration services",
+  "servicesTitle": "Other UK immigration services",
   "shareImage": "/images/uploads/gemini_generated_image_jaik3hjaik3hjaik.jpg",
-  "description": "UK immigration advice from IAA-regulated advisers: spouse visas, Skilled Worker, ILR, British citizenship and sponsor licences. Part of Unique Visa Services.",
+  "description": "UK partner visa advice from IAA-regulated advisers: spouse, fiancé, unmarried and civil partner visas, extensions and settlement. Based in Manchester.",
   "faqs": [
+    {
+      "q": "Which partner visa do I need?",
+      "a": "If you’re married, it’s usually a [spouse visa](/spouse-visa-application/). If you plan to marry in the UK, a [fiancé visa](/fiance-visa-uk/). If you’ve been together for at least 2 years but aren’t married, an [unmarried partner visa](/unmarried-partner-visa/)."
+    },
+    {
+      "q": "How much do we need to earn?",
+      "a": "£29,000 a year for most new applications. Savings above £16,000 can help make up a shortfall, and some people who receive certain benefits are exempt. Try our [spouse visa calculator](/spouse-visa-calculator/)."
+    },
+    {
+      "q": "How long does a partner visa take?",
+      "a": "Usually up to 12 weeks if you apply from outside the UK, and up to 8 weeks from inside the UK if you meet the financial and English requirements."
+    },
     {
       "q": "Are you regulated?",
       "a": "Yes. UK Immigration Advisory is a trading name of Unique Visa Services Ltd, regulated by the Immigration Advice Authority (IAA), reference F200700144. You can check our registration on the IAA’s online register."
@@ -84,22 +100,12 @@
       "a": "We’ll confirm the consultation fee when you book, and agree any further fee in writing before we start work."
     },
     {
-      "q": "Can I count my trips abroad myself?",
-      "a": "Yes, use our [absence calculator](/absence-calculator/) as a guide. Rules and exceptions vary by route, so we check your exact position at consultation."
-    },
-    {
       "q": "Do you only help people in Manchester?",
       "a": "No. We give UK immigration advice to clients across the UK and overseas by phone, video call and email."
     }
   ],
-  "cardText": "Time spent outside the UK can make or break your application. Know where you stand before you apply.",
+  "cardText": "Money evidence is where many partner applications go wrong. Check your figures before you pay the Home Office.",
   "services": [
-    {
-      "page": "spouse-visa-uk",
-      "icon": "heart",
-      "title": "Spouse and partner visas",
-      "text": "Joining a British or settled partner, extensions and switching."
-    },
     {
       "page": "skilled-worker-visa",
       "icon": "briefcase",
@@ -135,12 +141,46 @@
       "icon": "plane",
       "title": "Visit visas",
       "text": "Family visits, tourism and business trips to the UK."
+    }
+  ],
+  "partnersTitle": "Which partner visa do you need?",
+  "partnersIntro": "It depends on your relationship and where you are now. Choose the one that sounds like you.",
+  "partners": [
+    {
+      "page": "spouse-visa-application",
+      "icon": "heart",
+      "title": "We’re married",
+      "text": "Spouse visa, for husbands and wives of British or settled partners."
     },
     {
-      "page": "uk-immigration-tools",
-      "icon": "calculator",
-      "title": "Free immigration tools",
-      "text": "Check ILR dates, absences, spouse visa income and Home Office fees."
+      "page": "fiance-visa-uk",
+      "icon": "clock",
+      "title": "We’re engaged",
+      "text": "Fiancé(e) visa, to come to the UK and marry within 6 months."
+    },
+    {
+      "page": "unmarried-partner-visa",
+      "icon": "home",
+      "title": "We’re not married",
+      "text": "Unmarried partner visa, for couples together for at least 2 years."
+    },
+    {
+      "page": "civil-partner-visa",
+      "icon": "people",
+      "title": "We’re civil partners",
+      "text": "Civil partner visa, with the same rules as a spouse visa."
+    },
+    {
+      "page": "spouse-visa-extension",
+      "icon": "passport",
+      "title": "My partner visa is ending",
+      "text": "Extend your visa for another 2 years 6 months, before it expires."
+    },
+    {
+      "page": "british-citizenship-for-spouses",
+      "icon": "shield",
+      "title": "I want to become British",
+      "text": "Citizenship for husbands, wives and civil partners of British citizens."
     }
   ]
 }
