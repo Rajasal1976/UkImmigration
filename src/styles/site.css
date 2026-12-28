@@ -365,6 +365,7 @@ a.card:hover { border-color: var(--green-800); color: inherit; }
 .trust-line div:first-child { border-left: 0; padding-left: 0; }
 .trust-line strong { display: block; font-family: var(--serif); font-size: 22px; color: var(--ink); font-weight: 600; }
 .services { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.services-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .service { background: #fff; padding: 30px 26px; text-decoration: none; color: var(--ink-soft) !important; display: flex; flex-direction: column; gap: 10px; min-height: 220px; }
 .service:hover { background: var(--gold-soft); }
 .service svg { color: var(--gold-text); }
@@ -394,13 +395,13 @@ a.card:hover { border-color: var(--green-800); color: inherit; }
 .req-list li svg { flex: none; color: var(--gold-text); margin-top: 3px; }
 @media (max-width: 1000px) {
   .home-hero .wrap, .navy-band .wrap { grid-template-columns: 1fr; }
-  .services, .steps4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .services, .services-3, .steps4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .trust-line .wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .trust-line div:nth-child(3) { border-left: 0; padding-left: 0; }
 }
 @media (max-width: 600px) {
   .home-hero { padding: 48px 0; }
-  .services, .steps4, .trust-line .wrap { grid-template-columns: 1fr; }
+  .services, .services-3, .steps4, .trust-line .wrap { grid-template-columns: 1fr; }
   .trust-line div { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); }
   .trust-line div:first-child { border-top: 0; }
   .steps4 { padding: 52px 0; }

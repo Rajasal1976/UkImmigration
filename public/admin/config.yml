@@ -206,6 +206,19 @@ collections:
             fields:
               - { name: title, label: Title, widget: string }
               - { name: text, label: Text, widget: string }
+          - { name: partnersTitle, label: Partner visas heading, widget: string }
+          - { name: partnersIntro, label: Partner visas introduction, widget: text }
+          - name: partners
+            label: Partner visa cards
+            label_singular: card
+            widget: list
+            summary: '{{fields.title}}'
+            hint: 'Each card links to the page you choose, so it always leads to a real page.'
+            fields:
+              - { name: page, label: Links to page, widget: relation, collection: pages, value_field: '{{slug}}', search_fields: [h1], display_fields: [h1] }
+              - { name: icon, label: Icon, widget: select, options: ['briefcase','trade','factory','stall','people','tool','mic','map','book','sun','heart','home','medical','leaf','yoga','school','plane','passport','camera','film','mountain','chart','family','check','info','shield','clock','pin','scales'], default: check }
+              - { name: title, label: Title, widget: string, required: false }
+              - { name: text, label: Text, widget: string, required: false }
           - { name: servicesTitle, label: Services heading, widget: string }
           - { name: servicesIntro, label: Services introduction, widget: text }
           - name: services

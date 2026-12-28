@@ -4,15 +4,15 @@
   "category": "News",
   "focusKeyword": "earned settlement earnings",
   "shareImage": "/images/share.jpg",
-  "intro": "On 2 November 2026 the Home Office confirmed its earned settlement plans, where how soon you can get ILR depends largely on what you earn. Here we set out the earned settlement earnings thresholds for each route, the other conditions, and what we know about when the new rules will start.",
+  "intro": "Under the government’s earned settlement plans, how soon you can get ILR depends largely on what you earn. The first rules start on 27 January 2027, for Skilled Workers. Here we set out the earned settlement earnings thresholds, what is now law, and what is still only planned.",
   "sections": [
     {
       "heading": "Earned settlement earnings thresholds at a glance",
-      "text": "- 3 years: earnings of £125,141 in three of the last four years, or membership of a highest talent group still to be defined.\n- 5 years: earnings of £50,271 in three of the last five years, five years in an eligible public service job such as doctor, nurse or teacher, or a British connection.\n- 10 years: the new standard route, with earnings of at least £12,571 in five of the previous seven years. Couples can combine earnings to reach £25,142.\n- 20 years: for people whose immigration breaches or use of public funds stop them qualifying sooner.\n\nThe earlier proposal for a 15-year route for jobs below degree level has been dropped."
+      "text": "These are the thresholds the government announced on 2 November 2026. Only part of the plan is in the rules so far (see below).\n\n- 3 years: earnings of £125,141 in three of the last four years, or membership of a highest talent group still to be defined.\n- 5 years: earnings of £50,271 in three of the last five years, five years in an eligible public service job such as doctor, nurse or teacher, or a British connection.\n- 10 years: the new standard route, with earnings of at least £12,571 in five of the previous seven years. Couples can combine earnings to reach £25,142.\n- 20 years: for people whose immigration breaches or use of public funds stop them qualifying sooner.\n\nThe earlier proposal for a 15-year route for jobs below degree level has been dropped."
     },
     {
-      "heading": "Conditions for every route",
-      "text": "As well as meeting the earnings test, applicants will need to:\n- speak English to a high standard\n- have no criminal record\n- have no outstanding debts to the government\n- have paid National Insurance for at least three years\n\nThe 3, 5 and 10-year routes aren’t open to people who have claimed public funds in the last five years or have a qualifying immigration breach."
+      "heading": "Conditions planned for every route",
+      "text": "As well as meeting the earnings test, the government plans to ask applicants to:\n- speak English to a high standard\n- have no criminal record\n- have no outstanding debts to the government\n- have paid National Insurance for at least three years\n\nThe 3, 5 and 10-year routes aren’t open to people who have claimed public funds in the last five years or have a qualifying immigration breach.\n\nThese wider conditions aren’t part of the first phase in January."
     },
     {
       "heading": "Who keeps a 5-year route",
@@ -20,11 +20,11 @@
     },
     {
       "heading": "When do the earned settlement rules start?",
-      "text": "They haven’t started yet. The government says changes will begin to be laid in the December 2026 Immigration Rules and will be brought in over the course of 2027, with detailed guidance to follow. Until the new rules apply to you, the current settlement rules continue.\n\nSeparately, the English level for settlement rises to B2 from 26 March 2027. Read our news story on [B2 English for ILR](/blog/b2-english-for-ilr/)."
+      "text": "The first phase starts on 27 January 2027 and covers Skilled Workers only. From that date most need 10 years. Those paid at least £50,271 by their sponsor, and some health, care and education workers, can still settle after 5 years. For the January rules, it’s your sponsored salary when you apply that is checked, not your earnings in three of the last five years.\n\nApplications made before 27 January 2027 are decided under the current rules. Read [Skilled Worker ILR: what to do before 27 January 2027](/blog/skilled-worker-ilr-january-2027/).\n\nThe 3-year route and changes to other visas are not in the rules yet. More changes are expected in stages during 2027 and 2028. Separately, the English level for settlement rises to B2 from 26 March 2027: see [B2 English for ILR](/blog/b2-english-for-ilr/)."
     },
     {
       "heading": "How earned settlement earnings are likely to be counted",
-      "text": "The thresholds refer to earnings over several years, so keep good records: payslips, P60s, tax returns and bank statements. If your income comes from self-employment, a company you own or several jobs, the evidence rules will matter, and these haven’t been published yet. Couples should keep evidence of both incomes."
+      "text": "The wider plans refer to earnings over several years, so keep good records: payslips, P60s, tax returns and bank statements. If your income comes from self-employment, a company you own or several jobs, the evidence rules will matter, and these haven’t been published yet. Couples should keep evidence of both incomes."
     },
     {
       "heading": "How we can help",
@@ -34,15 +34,15 @@
   "faqs": [
     {
       "q": "What earnings do I need for 5-year settlement?",
-      "a": "£50,271 in three of the last five years under the plans announced on 2 November 2026, unless you qualify another way, such as through an eligible public service job."
+      "a": "For Skilled Workers from 27 January 2027, your sponsor must pay you at least £50,271 a year and the going rate for your job, unless you qualify another way, such as through a listed health or education job."
     },
     {
       "q": "Are the earned settlement rules in force?",
-      "a": "Not yet. They’ll start to be laid from December 2026 and brought in during 2027."
+      "a": "The first phase starts on 27 January 2027 for Skilled Workers. The rest is expected in stages during 2027 and 2028."
     },
     {
       "q": "Can couples combine earnings?",
-      "a": "Yes, for the 10-year route couples can combine earnings to reach £25,142."
+      "a": "That’s the plan for the 10-year route, where couples could combine earnings to reach £25,142. It isn’t in the rules yet."
     },
     {
       "q": "What if I’ve claimed benefits?",
@@ -52,5 +52,6 @@
   "relatedPage": "/ilr-changes-2026/",
   "relatedLabel": "ILR changes 2026 explained",
   "title": "Earned Settlement Earnings Thresholds Explained",
-  "description": "Earned settlement earnings thresholds for ILR: £125,141 for 3 years, £50,271 for 5 years and £12,571 for the standard 10-year route. Start dates and conditions."
+  "description": "Earned settlement earnings thresholds for ILR explained: what starts on 27 January 2027 for Skilled Workers, the £50,271 5-year route and what’s still planned.",
+  "updated": "2026-12-28"
 }
